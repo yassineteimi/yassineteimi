@@ -38,4 +38,4 @@ CKA, CKS, Red Hat Certified OpenShift Administrator, Red Hat Certified Specialis
 
 ## Contact
 
-[Portfolio](https://yassineteimi.github.io/myresume/) · [LinkedIn](https://www.linkedin.com/in/yassine-teimi/) · yteimi@gmail.com
+[LinkedIn](https://www.linkedin.com/in/yassine-teimi/) · yteimi@gmail.com
