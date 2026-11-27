@@ -1,10 +1,11 @@
-<img src="assets/banner.jpg" alt="Yassine Teimi. Solutions architect at IBM in Paris. GPU platforms underneath, AI agents on top." width="100%">
+# Yassine Teimi
 
-I'm a solutions architect at IBM in Paris. Since 2013 I've taken platforms from the first workshop to production, mostly for banks and regulated companies.
+Solutions architect in Paris. I design AI platforms and AI agents, then build and test them hands-on.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-teimi/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:yteimi@gmail.com)
 
 Client work comes first. Most projects link to a case study with the problem, the decisions, the build and the result.
-
-[LinkedIn](https://www.linkedin.com/in/yassine-teimi/) · yteimi@gmail.com
 
 ## Client work
 
@@ -93,9 +94,9 @@ Web and mobile money transfer across the Middle East and Africa, with a real-tim
 </tr>
 </table>
 
-## Built in public
+## Hands-on AI labs
 
-My own PoCs, with the decisions, the numbers and what didn't work.
+Proofs of concept I designed, built and ran myself: GPU clusters on rented NVIDIA hardware with measured fault detection and recovery, AI agent gateways on a Kubernetes lab, and security gates on live GitLab pipelines. The two newest are still in progress and say so.
 
 | Project | What it shows | Proof |
 | --- | --- | --- |
@@ -107,10 +108,22 @@ My own PoCs, with the decisions, the numbers and what didn't work.
 | [MCP for e-commerce](https://yassineteimi.github.io/mcp-ecommerce-agent/)<br><sub>AI agents</sub> | Agents that read live orders, stock and returns through MCP servers. Agents propose actions and a human approves them. | [Write-up](https://yassineteimi.github.io/mcp-ecommerce-agent/) |
 | [GitLab DevSecOps on the Free tier](https://yteimi1.gitlab.io/gitlab-devsecops-tier-poc/)<br><sub>DevSecOps</sub> | Every tier claim measured on a running pipeline, plus the gate that stops a deploy. | [Findings](https://yteimi1.gitlab.io/gitlab-devsecops-tier-poc/) |
 
-I built the NCP project with a team of Claude Code sessions on a hard deadline: a lead session planned while specialist sessions worked in parallel.
-
 ## Certifications
 
-CKA, CKS, Red Hat Certified OpenShift Administrator, Red Hat Certified Specialist in Containers and Kubernetes, AWS Solutions Architect Associate, Terraform Associate, Vault Associate.
-
-In progress: NVIDIA NCA-AIIO, Claude Certified Architect.
+<table>
+<tr>
+<td align="center" width="33%"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="110" alt="CKA badge"><br><b>Certified Kubernetes Administrator (CKA)</b><br><sub>The Linux Foundation</sub></td>
+<td align="center" width="33%"><img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="110" alt="CKS badge"><br><b>Certified Kubernetes Security Specialist (CKS)</b><br><sub>The Linux Foundation</sub></td>
+<td align="center" width="33%"><img src="https://images.credly.com/images/e7a34dc0-feb1-44a1-b8e7-3f825faf1c8e/blob" width="110" alt="Red Hat OpenShift Administrator badge"><br><b>Red Hat Certified OpenShift Administrator</b><br><sub>Red Hat</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="https://images.credly.com/images/1dd8824f-d6b6-4967-906a-7bd3c0063fae/image.png" width="110" alt="Red Hat Containers and Kubernetes badge"><br><b>Red Hat Certified Specialist in Containers and Kubernetes</b><br><sub>Red Hat</sub></td>
+<td align="center" width="33%"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="110" alt="AWS Solutions Architect Associate badge"><br><b>AWS Certified Solutions Architect, Associate</b><br><sub>Amazon Web Services</sub></td>
+<td align="center" width="33%"><img src="https://images.credly.com/images/0dc62494-dc94-469a-83af-e35309f27356/blob" width="110" alt="Terraform Associate badge"><br><b>HashiCorp Certified: Terraform Associate</b><br><sub>HashiCorp</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="https://images.credly.com/images/d5bf51f3-18cd-4a7a-8031-e2e365ebb0ba/blob" width="110" alt="Vault Associate badge"><br><b>HashiCorp Certified: Vault Associate</b><br><sub>HashiCorp</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
