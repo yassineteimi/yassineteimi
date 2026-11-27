@@ -8,7 +8,7 @@
 | **When** | March to June 2024, with IBM Client Engineering |
 | **My part** | Instana expert in a four-person IBM team: scope and success criteria with the client, agent install on OpenShift and Windows, remote monitoring of IBM i, dashboards and alerts, the final demo, sizing for the proposal, training the integration partner's team |
 | **Client stack** | Legacy: IIS 10, .NET Framework 4.8, DB2 on IBM i, SQL Server. Target: OpenShift 4.12 on-premises, .NET Core, RabbitMQ, Azure SQL. Instana with a SaaS backend. |
-| **Result** | Homebox signed an annual Instana SaaS subscription right after the PoC. |
+| **Result** | The client's team rated the PoC 9.5 out of 10 in an internal survey, and Homebox signed an annual Instana SaaS subscription right after. |
 
 ## The problem
 
@@ -27,7 +27,7 @@ The client set its success criteria up front: baselines with alerts on unusual b
 
 ## Two stacks, both traced
 
-Three applications were in scope, on twelve machines: BoxPro Web and the call center on the legacy side, and Ariane on OpenShift.
+Three applications were in scope, on twelve machines: BoxPro Web and the call center on the legacy side, and Ariane on OpenShift. Instana ran in both pre-production and production.
 
 ```mermaid
 flowchart LR
@@ -56,7 +56,17 @@ So I limited the agent's IBM i sensor to Homebox's own subsystem. The agent read
 
 I worked in their agile rhythm, close to their Scrum Master. Every piece of work was a Jira user story, so anyone could see what was waiting, what was in progress and what was done. I joined their Slack and talked to the head of IT and the Scrum Master directly. When the team hit a technical question, I got on a call right away and answered for their setup, not with a link to the docs.
 
-At the final restitution the room was full of developers. I followed requests through their own applications, and they saw the stack trace, the logs and the root cause on one screen, already correlated. Correlation is what landed. Before Instana, finding a root cause took the team hours; with it, minutes. Nobody timed that, so read it as what the team and I saw, not a benchmark.
+At the final restitution the room was full of developers. I followed requests through their own applications, and they saw the stack trace, the logs and the root cause on one screen, already correlated. Correlation is what landed.
+
+## How the team judged it
+
+Developers and sysadmins didn't just watch demos. They used Instana themselves, each from their own angle, in pre-production and in production.
+
+Then the Scrum Master ran an internal survey on Confluence, where each person rated every success criterion and every pain point. The score came out at 9.5 out of 10, and at the restitution everyone in the room gave their go.
+
+The head of IT got his own view. I built custom dashboards that showed each application at a high level, the number of incidents over time and the mean time to resolve. He reviewed them during the PoC, and his feedback was positive.
+
+The developers put the difference in their own words: finding a root cause used to take them hours, and with Instana it took minutes. That's their feedback, not a timed test.
 
 ## Why it was won, as I see it
 
@@ -65,20 +75,23 @@ At the final restitution the room was full of developers. I followed requests th
 - Correlation turned a pile of data into an answer, and the alerts gave them a head start on incidents.
 - The work was visible the whole time, and answers came fast.
 
-Developers, sysadmins, the IT team and the head of IT all backed it. It was a technical win as much as a sales one.
+It was a technical win as much as a sales one.
 
 ## Results and how they were measured
 
 | Result | How it was measured |
 | --- | --- |
 | Won: annual Instana SaaS subscription | Homebox signed right after the PoC |
+| 9.5 out of 10 from the client's team | Internal survey run by their Scrum Master: every success criterion and pain point rated |
+| A go from everyone at the restitution | Each person in the room gave their go |
 | Agents running on Ariane's OpenShift cluster | The main success criterion, shown on their cluster |
 | Requests traced end to end within each stack | Shown at the restitution, on their own applications |
 | Only Homebox data left the shared DB2 and clusters | Agent sensor limited to Homebox's subsystem, namespaces on OpenShift |
 | Alerts in their ticketing system | Alerts wired to their tool during the PoC |
+| Incidents and MTTR in front of the head of IT | Custom dashboards he reviewed during the PoC |
 
 ## Limits
 
-The PoC ran in pre-production. What happened in production after the signature isn't part of this page. No incident times were measured, so there's no MTTR figure here.
+We set up service levels in Instana but didn't test them during the PoC. MTTR was on the head of IT's dashboard, but I have no before-and-after figure to publish, so there isn't one here.
 
 [← Back to profile](../README.md)

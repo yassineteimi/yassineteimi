@@ -47,7 +47,7 @@ One shared GPU pool for several data science teams, with fair scheduling and liv
 
 The bank chose the failure scenarios. The PoC had to show each one across its legacy and newer systems.
 
-**Won. Signed in late 2025.** My second observability PoC win, after Homebox.
+**Won. Signed in late 2025.**
 
 [Case study](case-studies/observability-pocs.md)
 
@@ -60,7 +60,7 @@ The bank chose the failure scenarios. The PoC had to show each one across its le
 
 One view of a legacy .NET app with DB2 on IBM i and its microservices replacement on OpenShift, while both ran side by side.
 
-**Won. Annual Instana SaaS subscription signed right after the PoC.**
+**Won. Team survey: 9.5 out of 10. Annual Instana SaaS subscription signed.**
 
 [Case study](case-studies/homebox-observability.md)
 

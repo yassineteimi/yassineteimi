@@ -1,6 +1,6 @@
 [← Back to profile](../README.md)
 
-# Observability PoCs: four engagements, two won
+# Observability PoCs in banking, healthcare, insurance and self-storage
 
 | | |
 | --- | --- |
@@ -8,7 +8,7 @@
 | **When** | 2024 to 2025, with IBM |
 | **My part** | PoC scope and scenarios, install in the client's environment, demos, sizing for the commercial proposal, training the partner's team |
 | **Stack** | IBM Instana, OpenTelemetry, OpenShift, .NET, IBM i, VMware, Windows Server |
-| **Result** | Two won. Homebox signed an annual Instana SaaS subscription right after its PoC in 2024. The bank chose Instana after its PoC and signed in late 2025. |
+| **Result** | Won at Homebox: an annual Instana SaaS subscription right after the PoC, in 2024. Won at the bank: it chose Instana after the PoC and signed in late 2025. |
 
 ## The problem
 
@@ -45,7 +45,7 @@ flowchart LR
 
 | Result | How it was measured |
 | --- | --- |
-| PoC won at Homebox | Annual Instana SaaS subscription, signed right after the PoC in 2024 |
+| PoC won at Homebox | The team's internal survey scored it 9.5 out of 10, then Homebox signed an annual Instana SaaS subscription in 2024 |
 | PoC won at the bank | Scenarios chosen by the bank, then the bank's decision to sign in late 2025 |
 | Three PoCs delivered in 2024 | Scenarios agreed in the workshops, played on the client's systems |
 | Proposals based on real data | Sizing from the PoC environments |
