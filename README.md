@@ -47,11 +47,26 @@ One shared GPU pool for several data science teams, with fair scheduling and liv
 
 The bank chose the failure scenarios. The PoC had to show each one across its legacy and newer systems.
 
-**Won. Signed in late 2025.** One of four observability PoCs I ran.
+**Won. Signed in late 2025.** My second observability PoC win, after Homebox.
 
 [Case study](case-studies/observability-pocs.md)
 
 </td>
+<td width="50%" valign="top">
+
+### [Observability PoC won at Homebox](case-studies/homebox-observability.md)
+
+<sub>HOMEBOX (ROUSSELET GROUP) · IBM · 2024</sub>
+
+One view of a legacy .NET app with DB2 on IBM i and its microservices replacement on OpenShift, while both ran side by side.
+
+**Won. Annual Instana SaaS subscription signed right after the PoC.**
+
+[Case study](case-studies/homebox-observability.md)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [APIs for Orange's self-care app](case-studies/orange-self-care-apis.md)
@@ -65,8 +80,6 @@ API architect behind the in-app flow that helps customers fix their home interne
 [Case study](case-studies/orange-self-care-apis.md)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Search on Kubernetes](case-studies/schneider-search.md)
@@ -80,6 +93,8 @@ One search across Salesforce and internal systems, with security scans inside th
 [Case study](case-studies/schneider-search.md)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Money transfer in 9 countries
@@ -91,6 +106,7 @@ Web and mobile money transfer across the Middle East and Africa, with a real-tim
 **Live in 9 countries, with more than 30 engineers.**
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

@@ -1,6 +1,6 @@
 [← Back to profile](../README.md)
 
-# Observability PoCs: four engagements, one won at a French bank
+# Observability PoCs: four engagements, two won
 
 | | |
 | --- | --- |
@@ -8,7 +8,7 @@
 | **When** | 2024 to 2025, with IBM |
 | **My part** | PoC scope and scenarios, install in the client's environment, demos, sizing for the commercial proposal, training the partner's team |
 | **Stack** | IBM Instana, OpenTelemetry, OpenShift, .NET, IBM i, VMware, Windows Server |
-| **Result** | The bank chose Instana after the PoC. The contract was signed in late 2025. |
+| **Result** | Two won. Homebox signed an annual Instana SaaS subscription right after its PoC in 2024. The bank chose Instana after its PoC and signed in late 2025. |
 
 ## The problem
 
@@ -16,7 +16,7 @@ Each client had the same gap in a different shape.
 
 - **Cypath:** the core application, used remotely by every lab, kept slowing down. The CTO had no tool to find the cause.
 - **IRCEM:** incidents hit the customer portal, and the team could see the infrastructure but not the application.
-- **Homebox:** a legacy monolith and a new microservices platform on OpenShift had to run side by side during the migration, and both needed to be visible.
+- **Homebox:** a legacy monolith and a new microservices platform on OpenShift had to run side by side during the migration, and both needed to be visible. It has [its own case study](homebox-observability.md).
 - **The bank:** legacy and newer systems that had to be watched in one place.
 
 ## How I ran the PoCs
@@ -45,6 +45,7 @@ flowchart LR
 
 | Result | How it was measured |
 | --- | --- |
+| PoC won at Homebox | Annual Instana SaaS subscription, signed right after the PoC in 2024 |
 | PoC won at the bank | Scenarios chosen by the bank, then the bank's decision to sign in late 2025 |
 | Three PoCs delivered in 2024 | Scenarios agreed in the workshops, played on the client's systems |
 | Proposals based on real data | Sizing from the PoC environments |
